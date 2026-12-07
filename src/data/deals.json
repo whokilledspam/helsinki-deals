@@ -1,587 +1,391 @@
 {
-  "lastCrawled": "2026-11-30T18:21:05.531Z",
+  "lastCrawled": "2026-12-07T18:26:05.135Z",
   "deals": [
     {
       "storeId": "stockmann",
-      "description": "VIELÄ EHDIT! BLACK FRIDAY –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "ENÄÄ TÄNÄÄN! BLACK FRIDAY: JOPA –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "LAUKKUJA JOPA –50%",
-      "percentage": "50%",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "POLO RALPH LAUREN –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "KODINTUOTTEET JOPA –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "MIESTEN MUOTIA JOPA –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "KOSMETIIKKAA –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "NAISTEN TAKIT –25 %",
-      "percentage": "25 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-11-30T18:19:29.374Z"
-    },
-    {
-      "storeId": "sokos-helsinki",
-      "description": "Cyber Monday–25 %",
-      "percentage": "25 %",
-      "url": "https://www.sokos.fi/",
-      "foundAt": "2026-11-30T18:19:29.200Z"
-    },
-    {
-      "storeId": "sokos-helsinki",
-      "description": "Åhléns-kynttilät –50 %",
-      "percentage": "50 %",
-      "url": "https://www.sokos.fi/",
-      "foundAt": "2026-11-30T18:19:29.200Z"
-    },
-    {
-      "storeId": "sokos-helsinki",
-      "description": "Kuukauden S-Edut vähintään –20 %",
+      "description": "JOPA –20 % ETUKUPONGEILLA",
       "percentage": "20 %",
-      "url": "https://www.sokos.fi/",
-      "foundAt": "2026-11-30T18:19:29.200Z"
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "sokos-helsinki",
-      "description": "Cyber Monday –25 % vain verkossa",
-      "percentage": "25 %",
-      "url": "https://www.sokos.fi/kategoria/kampanjat",
-      "foundAt": "2026-11-30T18:19:30.665Z"
+      "storeId": "stockmann",
+      "description": "–30 % JOULUKALENTERIT MYSTOCKMANN-JÄSENILLE",
+      "percentage": "30 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "sokos-helsinki",
-      "description": "Outletin löytöjä jopa –60 %",
-      "percentage": "60 %",
-      "url": "https://www.sokos.fi/kategoria/kampanjat",
-      "foundAt": "2026-11-30T18:19:30.665Z"
+      "storeId": "stockmann",
+      "description": "ETUKUPONGEILLA NAISTEN MUOTIA JOPA –20 %",
+      "percentage": "20 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "sokos-helsinki",
-      "description": "Asiakasomistaja-alennus −25%",
-      "percentage": "25%",
-      "url": "https://www.sokos.fi/kategoria/kampanjat",
-      "foundAt": "2026-11-30T18:19:30.665Z"
+      "storeId": "stockmann",
+      "description": "LAUKKUJA JOPA –50 %",
+      "percentage": "50 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "sokos-helsinki",
-      "description": "Asiakasomistaja-alennus −60%",
-      "percentage": "60%",
-      "url": "https://www.sokos.fi/kategoria/kampanjat",
-      "foundAt": "2026-11-30T18:19:30.665Z"
+      "storeId": "stockmann",
+      "description": "JOULULAHJAT NAISELLE JOPA –20 %",
+      "percentage": "20 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "sokos-helsinki",
-      "description": "Asiakasomistaja-alennus −40%",
-      "percentage": "40%",
-      "url": "https://www.sokos.fi/kategoria/kampanjat",
-      "foundAt": "2026-11-30T18:19:30.665Z"
+      "storeId": "stockmann",
+      "description": "JOULULAHJAT MIEHELLE JOPA –20 %",
+      "percentage": "20 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "jack-jones-forum",
-      "description": "BLACK FRIDAY | KAIKKI NORMAALIHINTAISET TUOTTEET -25%* BLACK FRIDAY | KAIKKI NORMAALIHINTAISET TUOTTEET -25%*",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi/fi/",
-      "foundAt": "2026-11-30T18:19:39.028Z"
+      "storeId": "stockmann",
+      "description": "ETUKUPONGEILLA KOSMETIIKKAA JOPA –20 %",
+      "percentage": "20 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
-      "storeId": "jack-jones-forum",
-      "description": "BLACK FRIDAY | KAIKKI NORMAALIHINTAISET TUOTTEET -25%*",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi/fi/",
-      "foundAt": "2026-11-30T18:19:39.028Z"
-    },
-    {
-      "storeId": "jack-jones-forum",
-      "description": "AlennusSelect option60%3650%87240%20730%86625%2318No elements found. Consider changing the search query.List is empty.TyhjennäValitse",
-      "percentage": "60%",
-      "url": "https://www.jackjones.com/fi-fi/vaatteet",
-      "foundAt": "2026-11-30T18:19:40.514Z"
-    },
-    {
-      "storeId": "jack-jones-forum",
-      "description": "Yksivärinen T-paita17.99 €13.49 €-25%Värit (3)Yksivärinen T-paita14.99 €11.24 €-25%Värit (20)Yksivärinen T-paita17.99 €13.49 €-25%Värit (3)Loose Fit Collegehousut39.99 €29.99 €-25%Värit (2)Huppari49.9",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi-fi/vaatteet",
-      "foundAt": "2026-11-30T18:19:40.514Z"
-    },
-    {
-      "storeId": "jack-jones-forum",
-      "description": "Yksivärinen T-paita17.99 €13.49 €-25%Värit (3)",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi-fi/vaatteet",
-      "foundAt": "2026-11-30T18:19:40.514Z"
-    },
-    {
-      "storeId": "jack-jones-forum",
-      "description": "17.99 €13.49 €-25%",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi-fi/vaatteet",
-      "foundAt": "2026-11-30T18:19:40.514Z"
-    },
-    {
-      "storeId": "jack-jones-forum",
-      "description": "Yksivärinen T-paita14.99 €11.24 €-25%Värit (20)",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi-fi/vaatteet",
-      "foundAt": "2026-11-30T18:19:40.514Z"
-    },
-    {
-      "storeId": "jack-jones-forum",
-      "description": "14.99 €11.24 €-25%",
-      "percentage": "-25%",
-      "url": "https://www.jackjones.com/fi-fi/vaatteet",
-      "foundAt": "2026-11-30T18:19:40.514Z"
-    },
-    {
-      "storeId": "vero-moda-forum",
-      "description": "25 % ALENNUS KAIKESTA PÄÄTTYY: 00:00:00🏃‍♀️25 % ALENNUS KAIKESTA PÄÄTTYY: 00:00:00🏃‍♀️",
-      "percentage": "25 % ALENNUS",
-      "url": "https://www.veromoda.com/fi/fi/",
-      "foundAt": "2026-11-30T18:19:44.132Z"
-    },
-    {
-      "storeId": "vero-moda-forum",
-      "description": "25 % ALENNUS KAIKESTA PÄÄTTYY: 00:00:00🏃‍♀️",
-      "percentage": "25 % ALENNUS",
-      "url": "https://www.veromoda.com/fi/fi/",
-      "foundAt": "2026-11-30T18:19:44.132Z"
+      "storeId": "stockmann",
+      "description": "KODINTUOTTEIDEN JÄSENEDUT –20 %",
+      "percentage": "20 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-07T18:24:35.022Z"
     },
     {
       "storeId": "kappahl-kamppi",
       "description": "Opiskelija-alennus Kappahlilla",
       "url": "https://www.kappahl.com/fi-fi/opiskelija-alennus",
-      "foundAt": "2026-11-30T18:19:43.806Z"
+      "foundAt": "2026-12-07T18:24:48.081Z"
     },
     {
       "storeId": "kappahl-kamppi",
       "description": "Näin shoppailet opiskelija-alennuksella verkossa",
       "url": "https://www.kappahl.com/fi-fi/opiskelija-alennus",
-      "foundAt": "2026-11-30T18:19:43.806Z"
+      "foundAt": "2026-12-07T18:24:48.081Z"
     },
     {
       "storeId": "kappahl-kamppi",
       "description": "Näin saat opiskelija-alennuksen myymälässä",
       "url": "https://www.kappahl.com/fi-fi/opiskelija-alennus",
-      "foundAt": "2026-11-30T18:19:43.806Z"
+      "foundAt": "2026-12-07T18:24:48.081Z"
     },
     {
       "storeId": "intersport-forum",
-      "description": "Cyber Monday! LAST CHANCE -30 %",
-      "percentage": "-30 %",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "Cyber Monday! -30 % Last Chance",
-      "percentage": "-30 %",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "30.11. asti Kaikki vaatteet -30 %",
-      "percentage": "-30 %",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "Black Friday Tarjoukset päättyvät keskiyöllä!Hyödynnä vielä tänään vuoden pimeimmät tarjoukset sekä -30% vaatteista Plussa-kortilla ja koodilla BF30 Osta Black Friday -diilit Vaatteet -30 %",
-      "percentage": "-30%",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "Osta Black Friday -diilit Vaatteet -30 %",
-      "percentage": "-30 %",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "Cyber Monday! -30 % Last ChanceLast Chance -osion poistohintaiset tuotteet -30 % lisäalennuksella Clubilaisille koodilla CYBER30. Voimassa 1.12. asti.",
-      "percentage": "-30 %",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "30.11. asti Kaikki vaatteet -30 %Vuoden pimeimmät hinnat myös vaatteissa! Saat kaikista vaatteista -30% Plussa-kortilla ja koodilla BF30 - vain 30.11. asti. Alennus lasketaan normaalihinnasta.",
-      "percentage": "-30 %",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "Pyörävarasto tyhjenee!Loppusyksyn tarjouksena erä Crescent-sähköpyöriä -40 %. Katso valikoima!",
+      "description": "Pyörävarasto tyhjenee!Hyödynnä loppuvuoden tarjoukset ja poimi uusi sähköpyörä jopa -40 %. Katso valikoima!",
       "percentage": "-40 %",
       "url": "https://www.intersport.fi/",
-      "foundAt": "2026-11-30T18:19:46.045Z"
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-30% Peak PerformanceM Original Hood (10)89,99 € Norm. hinta: 130€30pv alin hinta: 130€-35% Kari TraaRose High Waist Pants (55)69,99 € Norm. hinta: 109€30pv alin hinta: 109€ Under ArmourM Perf Tech 6i",
+      "percentage": "-30%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-35% Kari TraaRose High Waist Pants (55)69,99 € Norm. hinta: 109€30pv alin hinta: 109€",
+      "percentage": "-35%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-33% CraftADV Wool Warm Sock (2)19,99 € Norm. hinta: 30€30pv alin hinta: 30€",
+      "percentage": "-33%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-30% Peak PerformanceW Original Hood (6)89,99 € Norm. hinta: 130€30pv alin hinta: 130€",
+      "percentage": "-30%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-14% HaltiNordic Arcty II ski jacket M 299,00 € Norm. hinta: 350€30pv alin hinta: 350€",
+      "percentage": "-14%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-40% Helly HansenAden Down Jacket W (21)179,00 € Norm. hinta: 300€30pv alin hinta: 300€",
+      "percentage": "-40%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-34% Helly HansenCoastal 3.0 Parka M (3)229,00 € Norm. hinta: 350€30pv alin hinta: 350€",
+      "percentage": "-34%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-07T18:24:50.859Z"
     },
     {
       "storeId": "nike-aleksi",
-      "description": "Nike Cyber MondayUP TO 40% OFFShop Now",
-      "percentage": "40% OFF",
-      "url": "https://www.nike.com/fi/",
-      "foundAt": "2026-11-30T18:19:51.775Z"
+      "description": "Nike V5 RNRNike V5 RNRMen's Shoes62,99 €89,99 €30% offNike Studio Fleece Medium Weight 'Graphic Pack'Nike Studio Fleece Medium Weight 'Graphic Pack'Women's Oversized Cuffed Logo Trousers45,49 €64,99 €",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
     },
     {
       "storeId": "nike-aleksi",
-      "description": "skip to productsUp to 40% off selected styles for Nike Cyber Monday. Offer valid until 1st December 09:00 (CET). Shop NowDesign your shoes with Nike By You. Customise",
+      "description": "Nike V5 RNRNike V5 RNRMen's Shoes62,99 €89,99 €30% off",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
+    },
+    {
+      "storeId": "nike-aleksi",
+      "description": "Nike V5 RNRMen's Shoes62,99 €89,99 €30% off",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
+    },
+    {
+      "storeId": "nike-aleksi",
+      "description": "62,99 €89,99 €30% off",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
+    },
+    {
+      "storeId": "nike-aleksi",
+      "description": "Nike Studio Fleece Medium Weight 'Graphic Pack'Nike Studio Fleece Medium Weight 'Graphic Pack'Women's Oversized Cuffed Logo Trousers45,49 €64,99 €30% off",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
+    },
+    {
+      "storeId": "nike-aleksi",
+      "description": "Nike Studio Fleece Medium Weight 'Graphic Pack'Women's Oversized Cuffed Logo Trousers45,49 €64,99 €30% off",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
+    },
+    {
+      "storeId": "nike-aleksi",
+      "description": "45,49 €64,99 €30% off",
+      "percentage": "30% off",
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
+    },
+    {
+      "storeId": "nike-aleksi",
+      "description": "Nike Standard IssueNike Standard IssueMen's Therma-FIT Brushed Basketball Pullover Hoodie47,99 €79,99 €40% off",
       "percentage": "40% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
-    },
-    {
-      "storeId": "nike-aleksi",
-      "description": "Up to 40% off selected styles for Nike Cyber Monday. Offer valid until 1st December 09:00 (CET). Shop NowDesign your shoes with Nike By You. Customise",
-      "percentage": "40% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
-    },
-    {
-      "storeId": "nike-aleksi",
-      "description": "Nike P-6000Nike P-6000Men's Shoes87,49 €124,99 €30% offNike Sportswear WindpufferJust InNike Sportswear WindpufferWomen's Loose Storm-FIT Hooded Down Parka149,99 €299,99 €50% offNike P-6000 'Denim’Nik",
-      "percentage": "30% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
-    },
-    {
-      "storeId": "nike-aleksi",
-      "description": "Nike P-6000Nike P-6000Men's Shoes87,49 €124,99 €30% off",
-      "percentage": "30% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
-    },
-    {
-      "storeId": "nike-aleksi",
-      "description": "Nike P-6000Men's Shoes87,49 €124,99 €30% off",
-      "percentage": "30% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
-    },
-    {
-      "storeId": "nike-aleksi",
-      "description": "87,49 €124,99 €30% off",
-      "percentage": "30% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
-    },
-    {
-      "storeId": "nike-aleksi",
-      "description": "Nike Sportswear WindpufferJust InNike Sportswear WindpufferWomen's Loose Storm-FIT Hooded Down Parka149,99 €299,99 €50% off",
-      "percentage": "50% off",
-      "url": "https://www.nike.com/fi/w/sale-3yaep",
-      "foundAt": "2026-11-30T18:19:56.341Z"
+      "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
+      "foundAt": "2026-12-07T18:25:06.559Z"
     },
     {
       "storeId": "uff-fredrikinkatu",
       "description": "VARAINKERUUkampanjat myymälöissä",
       "url": "https://uff.fi/myymala-kampanjat/",
-      "foundAt": "2026-11-30T18:20:09.259Z"
+      "foundAt": "2026-12-07T18:25:10.862Z"
     },
     {
       "storeId": "episode-iso-roobertinkatu",
       "description": "Premium secondhand clothing. Global supply for buyers who scale",
       "url": "https://www.episode.eu/",
-      "foundAt": "2026-11-30T18:20:12.737Z"
-    },
-    {
-      "storeId": "hugo-boss-esplanadi",
-      "description": "BLACK FRIDAYUP TO 30% OFF",
-      "percentage": "30% OFF",
-      "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
-    },
-    {
-      "storeId": "hugo-boss-esplanadi",
-      "description": "App only: spend €249 for extra 10% off*",
-      "percentage": "10% off",
-      "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
-    },
-    {
-      "storeId": "hugo-boss-esplanadi",
-      "description": "BLACK FRIDAY: Up to 30% off Men | Women | Kids",
-      "percentage": "30% off",
-      "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
-    },
-    {
-      "storeId": "hugo-boss-esplanadi",
-      "description": "BLACK FRIDAY: Up to 30% off",
-      "percentage": "30% off",
-      "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
-    },
-    {
-      "storeId": "hugo-boss-esplanadi",
-      "description": "Enjoy extra 10% off in the app with code APPBF when spending 249 €* Download the App i Only valid in the official HUGO BOSS App (where offered) from 29/11/2026 until 30/11/2026. The discount only appl",
-      "percentage": "10% off",
-      "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
+      "foundAt": "2026-12-07T18:25:13.948Z"
     },
     {
       "storeId": "hugo-boss-esplanadi",
       "description": "News from BOSS and HUGO",
       "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
+      "foundAt": "2026-12-07T18:25:22.016Z"
     },
     {
       "storeId": "hugo-boss-esplanadi",
       "description": "the hugo boss brands A century ago, HUGO BOSS began in Germany as a small factory and grew into a global fashion icon. Today, it offers two brands: BOSS and HUGO. BOSS is known for tailoring excellenc",
       "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
+      "foundAt": "2026-12-07T18:25:22.016Z"
     },
     {
       "storeId": "hugo-boss-esplanadi",
       "description": "A century ago, HUGO BOSS began in Germany as a small factory and grew into a global fashion icon. Today, it offers two brands: BOSS and HUGO. BOSS is known for tailoring excellence, offering suits, sm",
       "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-11-30T18:20:20.711Z"
+      "foundAt": "2026-12-07T18:25:22.016Z"
     },
     {
       "storeId": "marc-opolo-esplanadi",
-      "description": "Skip to main content 25% BLACK WEEK SPECIAL 25% BLACK WEEK SPECIAL Search Women Men",
-      "percentage": "25%",
+      "description": "Discover the Sale Discover the Sale",
       "url": "https://www.marc-o-polo.com/fi-fi/",
-      "foundAt": "2026-11-30T18:20:15.932Z"
+      "foundAt": "2026-12-07T18:25:17.871Z"
     },
     {
       "storeId": "marc-opolo-esplanadi",
-      "description": "25% BLACK WEEK SPECIAL 25% BLACK WEEK SPECIAL",
-      "percentage": "25%",
+      "description": "Discover the Sale",
       "url": "https://www.marc-o-polo.com/fi-fi/",
-      "foundAt": "2026-11-30T18:20:15.932Z"
-    },
-    {
-      "storeId": "marc-opolo-esplanadi",
-      "description": "25% BLACK WEEK SPECIAL",
-      "percentage": "25%",
-      "url": "https://www.marc-o-polo.com/fi-fi/",
-      "foundAt": "2026-11-30T18:20:15.932Z"
+      "foundAt": "2026-12-07T18:25:17.871Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "Men's Best Deals View all Label Sweatshirt -49% ORGANIC Add Choose SMLXLXXL Label Sweatshirt Label Sweatshirt Sale price $40.00 USD Regular price $79.00 USD Granton Light Pea Coat -50% WOOL RECYCLED A",
-      "percentage": "-49%",
+      "description": "Buy any 3 or more,get 25% off",
+      "percentage": "25% off",
       "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "foundAt": "2026-12-07T18:25:24.052Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "Label Sweatshirt -49% ORGANIC Add Choose SMLXLXXL Label Sweatshirt Label Sweatshirt Sale price $40.00 USD Regular price $79.00 USD",
-      "percentage": "-49%",
+      "description": "BUNDLE DEAL BUY 3 OR MORE, GET 25 % OFF",
+      "percentage": "25 % OFF",
       "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "foundAt": "2026-12-07T18:25:24.052Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "-49% ORGANIC Add Choose SMLXLXXL Label Sweatshirt Label Sweatshirt Sale price $40.00 USD Regular price $79.00 USD",
+      "description": "Kekkonen Sweatshirt -49% ORGANIC Add Choose SMLXLXXL Kekkonen Sweatshirt Kekkonen Sweatshirt Sale price $40.00 USD Regular price $79.00 USD Ape Hooded Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Ape H",
       "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-07T18:25:24.914Z"
+    },
+    {
+      "storeId": "makia-esplanadi",
+      "description": "-49% ORGANIC Add Choose SMLXLXXL Kekkonen Sweatshirt Kekkonen Sweatshirt Sale price $40.00 USD Regular price $79.00 USD",
+      "percentage": "-49%",
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-07T18:25:24.914Z"
     },
     {
       "storeId": "makia-esplanadi",
       "description": "-49% ORGANIC Add Choose SMLXLXXL",
       "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-07T18:25:24.914Z"
     },
     {
       "storeId": "makia-esplanadi",
       "description": "-49% ORGANIC",
       "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-07T18:25:24.914Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "Granton Light Pea Coat -50% WOOL RECYCLED Add Choose SMLXLXXL Granton Light Pea Coat Granton Light Pea Coat Sale price $88.00 USD Regular price $176.00 USD",
+      "description": "Ape Hooded Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Ape Hooded Sweatshirt Ape Hooded Sweatshirt Sale price $53.00 USD Regular price $106.00 USD",
       "percentage": "-50%",
-      "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-07T18:25:24.914Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "-50% WOOL RECYCLED Add Choose SMLXLXXL Granton Light Pea Coat Granton Light Pea Coat Sale price $88.00 USD Regular price $176.00 USD",
+      "description": "-50% ORGANIC Add Choose SMLXLXXL Ape Hooded Sweatshirt Ape Hooded Sweatshirt Sale price $53.00 USD Regular price $106.00 USD",
       "percentage": "-50%",
-      "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
-    },
-    {
-      "storeId": "makia-esplanadi",
-      "description": "-50% WOOL RECYCLED Add Choose SMLXLXXL",
-      "percentage": "-50%",
-      "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-11-30T18:20:22.676Z"
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-07T18:25:24.914Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Cyber Monday - up to 30% off until midnight Shop now",
-      "percentage": "30% off",
+      "description": "Jeffers Velvet Tuxedo Jacket €599 44 46 48 50 52 54 56 58",
       "url": "https://www.tigerofsweden.com/fi/",
-      "foundAt": "2026-11-30T18:20:34.578Z"
+      "foundAt": "2026-12-07T18:25:35.668Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Cyber Monday - up to 30% off until midnight",
-      "percentage": "30% off",
+      "description": "Adley Cotton Tuxedo Shirt €229 37 38 39 40 41 42 43 44 45",
       "url": "https://www.tigerofsweden.com/fi/",
-      "foundAt": "2026-11-30T18:20:34.578Z"
+      "foundAt": "2026-12-07T18:25:35.668Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Justin Slim-Fit Wool Jacket €329 €263,20 -20% 44 46 48 50 52 54 56 58 Tenuta Slim-Fit Wool Trousers €169 €135,20 -20% 44 46 48 50 52 54 56 58 Adley Forward Pointing Collar Shirt €119 €83,30 -30% 37 38",
-      "percentage": "-20%",
-      "url": "https://www.tigerofsweden.com/fi/en/black-friday/for-men/",
-      "foundAt": "2026-11-30T18:20:35.472Z"
+      "description": "Jonis Festive Wool Jacket €499 32 34 36 38 40 42 44 46",
+      "url": "https://www.tigerofsweden.com/fi/",
+      "foundAt": "2026-12-07T18:25:35.668Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "€329 €263,20 -20% 44 46 48 50 52 54 56 58",
-      "percentage": "-20%",
-      "url": "https://www.tigerofsweden.com/fi/en/black-friday/for-men/",
-      "foundAt": "2026-11-30T18:20:35.472Z"
-    },
-    {
-      "storeId": "tiger-of-sweden",
-      "description": "Tenuta Slim-Fit Wool Trousers €169 €135,20 -20% 44 46 48 50 52 54 56 58",
-      "percentage": "-20%",
-      "url": "https://www.tigerofsweden.com/fi/en/black-friday/for-men/",
-      "foundAt": "2026-11-30T18:20:35.472Z"
-    },
-    {
-      "storeId": "tiger-of-sweden",
-      "description": "€169 €135,20 -20% 44 46 48 50 52 54 56 58",
-      "percentage": "-20%",
-      "url": "https://www.tigerofsweden.com/fi/en/black-friday/for-men/",
-      "foundAt": "2026-11-30T18:20:35.472Z"
-    },
-    {
-      "storeId": "tiger-of-sweden",
-      "description": "Adley Forward Pointing Collar Shirt €119 €83,30 -30% 37 38 39 40 41 42 43 44 45",
-      "percentage": "-30%",
-      "url": "https://www.tigerofsweden.com/fi/en/black-friday/for-men/",
-      "foundAt": "2026-11-30T18:20:35.472Z"
-    },
-    {
-      "storeId": "tiger-of-sweden",
-      "description": "€119 €83,30 -30% 37 38 39 40 41 42 43 44 45",
-      "percentage": "-30%",
-      "url": "https://www.tigerofsweden.com/fi/en/black-friday/for-men/",
-      "foundAt": "2026-11-30T18:20:35.472Z"
+      "description": "Lucy Festive Satin Dress €379 32 34 36 38 40 42 44 46",
+      "url": "https://www.tigerofsweden.com/fi/",
+      "foundAt": "2026-12-07T18:25:35.668Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Trending Now AVERY €169.00 / Sale Elsa €279.00 €79.00 / Sale Elvi Dress €229.00 €79.00 / Sale Gerli Dress €229.00 €79.00 / Sale HAYDEN €198.00 €98.00 / Hely Dress €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "AVERY €169.00 / Sale Elsa €279.00 €79.00 / Sale Elvi Dress €229.00 €79.00 / Sale Gerli Dress €229.00 €79.00 / Sale HAYDEN €198.00 €98.00 / Hely Dress €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Skip to content EDITION OF 50 PIECES50 X 50 X 50 X 50 X 50 X 50 XNUMBERED EDITIONS ONLY NUMBERED EDITIONS, PLEASE BUY LESSWE ARE EVEN MORE SUSTAINABLE/// WELCOME TO OUR ART UNIVERSENO SOCIAL MEDIA ***",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Sale Elsa €279.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Elsa €279.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Sale Elvi Dress €229.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Elvi Dress €229.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Sale Gerli Dress €229.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-11-30T18:20:38.307Z"
+      "foundAt": "2026-12-07T18:25:37.239Z"
     },
     {
       "storeId": "uff-kamppi",
       "description": "VARAINKERUUkampanjat myymälöissä",
       "url": "https://uff.fi/myymala-kampanjat/",
-      "foundAt": "2026-11-30T18:20:53.066Z"
+      "foundAt": "2026-12-07T18:25:50.857Z"
+    },
+    {
+      "storeId": "gigantti-sport-kamppi",
+      "description": "Outlettäydennetty!",
+      "url": "https://www.xxl.fi/",
+      "foundAt": "2026-12-07T18:26:01.145Z"
     },
     {
       "storeId": "gigantti-sport-kamppi",
       "description": "Outletin myydyimmät",
       "url": "https://www.xxl.fi/",
-      "foundAt": "2026-11-30T18:21:03.609Z"
+      "foundAt": "2026-12-07T18:26:01.145Z"
     },
     {
       "storeId": "gigantti-sport-kamppi",
       "description": "Viikon kampanjat | XXL",
       "url": "https://www.xxl.fi/kampanjat?cid=outlet",
-      "foundAt": "2026-11-30T18:21:04.435Z"
+      "foundAt": "2026-12-07T18:26:02.487Z"
     },
     {
       "storeId": "gigantti-sport-kamppi",
       "description": "Uusi alempi hinta!",
       "url": "https://www.xxl.fi/kampanjat?cid=outlet",
-      "foundAt": "2026-11-30T18:21:04.435Z"
+      "foundAt": "2026-12-07T18:26:02.487Z"
     }
   ]
 }
