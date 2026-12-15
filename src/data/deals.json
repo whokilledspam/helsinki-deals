@@ -1,391 +1,467 @@
 {
-  "lastCrawled": "2026-12-07T18:26:05.135Z",
+  "lastCrawled": "2026-12-15T00:29:20.083Z",
   "deals": [
     {
       "storeId": "stockmann",
       "description": "JOPA –20 % ETUKUPONGEILLA",
       "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
     },
     {
       "storeId": "stockmann",
-      "description": "–30 % JOULUKALENTERIT MYSTOCKMANN-JÄSENILLE",
-      "percentage": "30 %",
-      "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
-    },
-    {
-      "storeId": "stockmann",
-      "description": "ETUKUPONGEILLA NAISTEN MUOTIA JOPA –20 %",
+      "description": "NAISTEN MUOTIA JOPA –20 %",
       "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
     },
     {
       "storeId": "stockmann",
-      "description": "LAUKKUJA JOPA –50 %",
-      "percentage": "50 %",
+      "description": "LAHJAT ETUKUPONGEILLA JOPA –20 %",
+      "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
     },
     {
       "storeId": "stockmann",
       "description": "JOULULAHJAT NAISELLE JOPA –20 %",
       "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
     },
     {
       "storeId": "stockmann",
-      "description": "JOULULAHJAT MIEHELLE JOPA –20 %",
+      "description": "JOULULAHJAT MIEHILLE JOPA –20 %",
       "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
     },
     {
       "storeId": "stockmann",
-      "description": "ETUKUPONGEILLA KOSMETIIKKAA JOPA –20 %",
+      "description": "KOSMETIIKKAA JOPA –20 %",
       "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
     },
     {
       "storeId": "stockmann",
       "description": "KODINTUOTTEIDEN JÄSENEDUT –20 %",
       "percentage": "20 %",
       "url": "https://www.stockmann.com/fi",
-      "foundAt": "2026-12-07T18:24:35.022Z"
+      "foundAt": "2026-12-15T00:27:40.746Z"
+    },
+    {
+      "storeId": "stockmann",
+      "description": "PRE-SALE JOPA –40 %",
+      "percentage": "40 %",
+      "url": "https://www.stockmann.com/fi",
+      "foundAt": "2026-12-15T00:27:40.746Z"
+    },
+    {
+      "storeId": "jack-jones-forum",
+      "description": "TALVI ALE | SAAT JOPA 50% ALENNUSTA VALITUISTA TUOTTEISTA TALVI ALE | SAAT JOPA 50% ALENNUSTA VALITUISTA TUOTTEISTA",
+      "percentage": "50% ALENNUS",
+      "url": "https://www.jackjones.com/fi/fi/",
+      "foundAt": "2026-12-15T00:27:50.681Z"
+    },
+    {
+      "storeId": "jack-jones-forum",
+      "description": "TALVI ALE | SAAT JOPA 50% ALENNUSTA VALITUISTA TUOTTEISTA",
+      "percentage": "50% ALENNUS",
+      "url": "https://www.jackjones.com/fi/fi/",
+      "foundAt": "2026-12-15T00:27:50.681Z"
     },
     {
       "storeId": "kappahl-kamppi",
       "description": "Opiskelija-alennus Kappahlilla",
       "url": "https://www.kappahl.com/fi-fi/opiskelija-alennus",
-      "foundAt": "2026-12-07T18:24:48.081Z"
+      "foundAt": "2026-12-15T00:27:54.870Z"
     },
     {
       "storeId": "kappahl-kamppi",
       "description": "Näin shoppailet opiskelija-alennuksella verkossa",
       "url": "https://www.kappahl.com/fi-fi/opiskelija-alennus",
-      "foundAt": "2026-12-07T18:24:48.081Z"
+      "foundAt": "2026-12-15T00:27:54.870Z"
     },
     {
       "storeId": "kappahl-kamppi",
       "description": "Näin saat opiskelija-alennuksen myymälässä",
       "url": "https://www.kappahl.com/fi-fi/opiskelija-alennus",
-      "foundAt": "2026-12-07T18:24:48.081Z"
+      "foundAt": "2026-12-15T00:27:54.870Z"
     },
     {
       "storeId": "intersport-forum",
-      "description": "Pyörävarasto tyhjenee!Hyödynnä loppuvuoden tarjoukset ja poimi uusi sähköpyörä jopa -40 %. Katso valikoima!",
-      "percentage": "-40 %",
+      "description": "-32% Kari TraaRose H/Z (68)79,99 € Norm. hinta: 119€30pv alin hinta: 119€ DevoldMulti Sport Merino 190 Set Man (2)89,99 € Norm. hinta: 139€30pv alin hinta: 89,99€ Under ArmourM Perf Tech 6in Boxer 3 p",
+      "percentage": "-32%",
       "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "-30% Peak PerformanceM Original Hood (10)89,99 € Norm. hinta: 130€30pv alin hinta: 130€-35% Kari TraaRose High Waist Pants (55)69,99 € Norm. hinta: 109€30pv alin hinta: 109€ Under ArmourM Perf Tech 6i",
-      "percentage": "-30%",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "-35% Kari TraaRose High Waist Pants (55)69,99 € Norm. hinta: 109€30pv alin hinta: 109€",
-      "percentage": "-35%",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
+      "foundAt": "2026-12-15T00:27:57.148Z"
     },
     {
       "storeId": "intersport-forum",
       "description": "-33% CraftADV Wool Warm Sock (2)19,99 € Norm. hinta: 30€30pv alin hinta: 30€",
       "percentage": "-33%",
       "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
+      "foundAt": "2026-12-15T00:27:57.148Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-30% Peak PerformanceM Original Hood (10)89,99 € Norm. hinta: 130€30pv alin hinta: 130€",
+      "percentage": "-30%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-15T00:27:57.148Z"
     },
     {
       "storeId": "intersport-forum",
       "description": "-30% Peak PerformanceW Original Hood (6)89,99 € Norm. hinta: 130€30pv alin hinta: 130€",
       "percentage": "-30%",
       "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
+      "foundAt": "2026-12-15T00:27:57.148Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "Peak PerformanceHelium Down Hood Jacket W (14)249,00 € Norm. hinta: 280€30pv alin hinta: 249€ Helly HansenAdore Puffy Parka W (75)199,00 € Norm. hinta: 380€30pv alin hinta: 179€-38% Helly HansenReine ",
+      "percentage": "-38%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-15T00:27:57.148Z"
+    },
+    {
+      "storeId": "intersport-forum",
+      "description": "-38% Helly HansenReine Parka M (3)229,00 € Norm. hinta: 370€30pv alin hinta: 370€",
+      "percentage": "-38%",
+      "url": "https://www.intersport.fi/",
+      "foundAt": "2026-12-15T00:27:57.148Z"
     },
     {
       "storeId": "intersport-forum",
       "description": "-14% HaltiNordic Arcty II ski jacket M 299,00 € Norm. hinta: 350€30pv alin hinta: 350€",
       "percentage": "-14%",
       "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
+      "foundAt": "2026-12-15T00:27:57.148Z"
     },
     {
       "storeId": "intersport-forum",
-      "description": "-40% Helly HansenAden Down Jacket W (21)179,00 € Norm. hinta: 300€30pv alin hinta: 300€",
+      "description": "-40% Helly HansenAden Down Jacket W (22)179,00 € Norm. hinta: 300€30pv alin hinta: 300€",
       "percentage": "-40%",
       "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
-    },
-    {
-      "storeId": "intersport-forum",
-      "description": "-34% Helly HansenCoastal 3.0 Parka M (3)229,00 € Norm. hinta: 350€30pv alin hinta: 350€",
-      "percentage": "-34%",
-      "url": "https://www.intersport.fi/",
-      "foundAt": "2026-12-07T18:24:50.859Z"
+      "foundAt": "2026-12-15T00:27:57.148Z"
     },
     {
       "storeId": "nike-aleksi",
-      "description": "Nike V5 RNRNike V5 RNRMen's Shoes62,99 €89,99 €30% offNike Studio Fleece Medium Weight 'Graphic Pack'Nike Studio Fleece Medium Weight 'Graphic Pack'Women's Oversized Cuffed Logo Trousers45,49 €64,99 €",
+      "description": "17,49 €24,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
       "description": "Nike V5 RNRNike V5 RNRMen's Shoes62,99 €89,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
       "description": "Nike V5 RNRMen's Shoes62,99 €89,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
       "description": "62,99 €89,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
       "description": "Nike Studio Fleece Medium Weight 'Graphic Pack'Nike Studio Fleece Medium Weight 'Graphic Pack'Women's Oversized Cuffed Logo Trousers45,49 €64,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
       "description": "Nike Studio Fleece Medium Weight 'Graphic Pack'Women's Oversized Cuffed Logo Trousers45,49 €64,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
       "description": "45,49 €64,99 €30% off",
       "percentage": "30% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "nike-aleksi",
-      "description": "Nike Standard IssueNike Standard IssueMen's Therma-FIT Brushed Basketball Pullover Hoodie47,99 €79,99 €40% off",
-      "percentage": "40% off",
+      "description": "Nike Studio Fleece Medium WeightJust InNike Studio Fleece Medium WeightWomen's Oversized Crew-Neck Sweatshirt47,99 €59,99 €20% off",
+      "percentage": "20% off",
       "url": "https://www.nike.com/fi/w/sale-gifts-3b0ufz3yaep",
-      "foundAt": "2026-12-07T18:25:06.559Z"
+      "foundAt": "2026-12-15T00:28:11.485Z"
     },
     {
       "storeId": "uff-fredrikinkatu",
       "description": "VARAINKERUUkampanjat myymälöissä",
       "url": "https://uff.fi/myymala-kampanjat/",
-      "foundAt": "2026-12-07T18:25:10.862Z"
+      "foundAt": "2026-12-15T00:28:15.110Z"
     },
     {
       "storeId": "episode-iso-roobertinkatu",
       "description": "Premium secondhand clothing. Global supply for buyers who scale",
       "url": "https://www.episode.eu/",
-      "foundAt": "2026-12-07T18:25:13.948Z"
+      "foundAt": "2026-12-15T00:28:18.139Z"
     },
     {
       "storeId": "hugo-boss-esplanadi",
-      "description": "News from BOSS and HUGO",
+      "description": "SALE: up to 40% off Men | Women | Kids",
+      "percentage": "40% off",
       "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-12-07T18:25:22.016Z"
+      "foundAt": "2026-12-15T00:28:25.868Z"
     },
     {
       "storeId": "hugo-boss-esplanadi",
-      "description": "the hugo boss brands A century ago, HUGO BOSS began in Germany as a small factory and grew into a global fashion icon. Today, it offers two brands: BOSS and HUGO. BOSS is known for tailoring excellenc",
+      "description": "SALE: up to 40% off",
+      "percentage": "40% off",
       "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-12-07T18:25:22.016Z"
+      "foundAt": "2026-12-15T00:28:25.868Z"
     },
     {
       "storeId": "hugo-boss-esplanadi",
-      "description": "A century ago, HUGO BOSS began in Germany as a small factory and grew into a global fashion icon. Today, it offers two brands: BOSS and HUGO. BOSS is known for tailoring excellence, offering suits, sm",
-      "url": "https://www.hugoboss.com/fi/",
-      "foundAt": "2026-12-07T18:25:22.016Z"
+      "description": "Quick Shop (Select your Size) -28% Slim-fit double-breasted short coat in a wool blend 499,00 € 359,00 € Price incl. VAT 30-Days-Best-Price: 359,00 € | -28% Color: Dark blue Color: Dark blue Color: Da",
+      "percentage": "-28%",
+      "url": "https://www.hugoboss.com/fi/en/sale-preview-men-clothing/",
+      "foundAt": "2026-12-15T00:28:31.501Z"
+    },
+    {
+      "storeId": "hugo-boss-esplanadi",
+      "description": "Quick Shop (Select your Size) -28%",
+      "percentage": "-28%",
+      "url": "https://www.hugoboss.com/fi/en/sale-preview-men-clothing/",
+      "foundAt": "2026-12-15T00:28:31.501Z"
+    },
+    {
+      "storeId": "hugo-boss-esplanadi",
+      "description": "Slim-fit double-breasted short coat in a wool blend 499,00 € 359,00 € Price incl. VAT 30-Days-Best-Price: 359,00 € | -28% Color: Dark blue Color: Dark blue Color: Dark blue",
+      "percentage": "-28%",
+      "url": "https://www.hugoboss.com/fi/en/sale-preview-men-clothing/",
+      "foundAt": "2026-12-15T00:28:31.501Z"
+    },
+    {
+      "storeId": "hugo-boss-esplanadi",
+      "description": "Quick Shop (Select your Size) -30% Slim-fit formal coat in wool with cashmere 549,00 € 379,00 € Price incl. VAT 30-Days-Best-Price: 379,00 € | -30% Color: Black Color: Black Color: Black",
+      "percentage": "-30%",
+      "url": "https://www.hugoboss.com/fi/en/sale-preview-men-clothing/",
+      "foundAt": "2026-12-15T00:28:31.501Z"
+    },
+    {
+      "storeId": "hugo-boss-esplanadi",
+      "description": "Quick Shop (Select your Size) -30%",
+      "percentage": "-30%",
+      "url": "https://www.hugoboss.com/fi/en/sale-preview-men-clothing/",
+      "foundAt": "2026-12-15T00:28:31.501Z"
+    },
+    {
+      "storeId": "hugo-boss-esplanadi",
+      "description": "Slim-fit formal coat in wool with cashmere 549,00 € 379,00 € Price incl. VAT 30-Days-Best-Price: 379,00 € | -30% Color: Black Color: Black Color: Black",
+      "percentage": "-30%",
+      "url": "https://www.hugoboss.com/fi/en/sale-preview-men-clothing/",
+      "foundAt": "2026-12-15T00:28:31.501Z"
     },
     {
       "storeId": "marc-opolo-esplanadi",
       "description": "Discover the Sale Discover the Sale",
       "url": "https://www.marc-o-polo.com/fi-fi/",
-      "foundAt": "2026-12-07T18:25:17.871Z"
+      "foundAt": "2026-12-15T00:28:21.770Z"
     },
     {
       "storeId": "marc-opolo-esplanadi",
       "description": "Discover the Sale",
       "url": "https://www.marc-o-polo.com/fi-fi/",
-      "foundAt": "2026-12-07T18:25:17.871Z"
+      "foundAt": "2026-12-15T00:28:21.770Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Whitelight APX HIPE® 2L Insulated Shell Jacket Women700,00 EUR 700,00 EUR",
+      "url": "https://www.peakperformance.com/fi/",
+      "foundAt": "2026-12-15T00:28:23.220Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Whitelight HIPE® 2L Insulated Shell Pants Women500,00 EUR 500,00 EUR",
+      "url": "https://www.peakperformance.com/fi/",
+      "foundAt": "2026-12-15T00:28:23.220Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Whitelight APX HIPE® 2L Insulated Shell Jacket Men700,00 EUR 700,00 EUR",
+      "url": "https://www.peakperformance.com/fi/",
+      "foundAt": "2026-12-15T00:28:23.220Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Whitelight HIPE® 2L Insulated Shell Pants Men500,00 EUR 500,00 EUR",
+      "url": "https://www.peakperformance.com/fi/",
+      "foundAt": "2026-12-15T00:28:23.220Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Glissade Down Ski Jacket Women500,00 EUR 500,00 EUR",
+      "url": "https://www.peakperformance.com/fi/",
+      "foundAt": "2026-12-15T00:28:23.220Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Big Logo Hood Men91,00 EUR 91,00 EUR",
+      "url": "https://www.peakperformance.com/fi/outlet",
+      "foundAt": "2026-12-15T00:28:28.239Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Commuter HIPE® 3L Shell Jacket Men192,00 EUR 192,00 EUR",
+      "url": "https://www.peakperformance.com/fi/outlet",
+      "foundAt": "2026-12-15T00:28:28.239Z"
+    },
+    {
+      "storeId": "peak-performance-esplanadi",
+      "description": "Treeline HIPE® 2.5L Shell Jacket Men187,50 EUR 187,50 EUR",
+      "url": "https://www.peakperformance.com/fi/outlet",
+      "foundAt": "2026-12-15T00:28:28.239Z"
     },
     {
       "storeId": "makia-esplanadi",
       "description": "Buy any 3 or more,get 25% off",
       "percentage": "25% off",
       "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-12-07T18:25:24.052Z"
+      "foundAt": "2026-12-15T00:28:40.224Z"
     },
     {
       "storeId": "makia-esplanadi",
       "description": "BUNDLE DEAL BUY 3 OR MORE, GET 25 % OFF",
       "percentage": "25 % OFF",
       "url": "https://www.makiaclothing.com/",
-      "foundAt": "2026-12-07T18:25:24.052Z"
+      "foundAt": "2026-12-15T00:28:40.224Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "Kekkonen Sweatshirt -49% ORGANIC Add Choose SMLXLXXL Kekkonen Sweatshirt Kekkonen Sweatshirt Sale price $40.00 USD Regular price $79.00 USD Ape Hooded Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Ape H",
-      "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
-      "foundAt": "2026-12-07T18:25:24.914Z"
-    },
-    {
-      "storeId": "makia-esplanadi",
-      "description": "-49% ORGANIC Add Choose SMLXLXXL Kekkonen Sweatshirt Kekkonen Sweatshirt Sale price $40.00 USD Regular price $79.00 USD",
-      "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
-      "foundAt": "2026-12-07T18:25:24.914Z"
-    },
-    {
-      "storeId": "makia-esplanadi",
-      "description": "-49% ORGANIC Add Choose SMLXLXXL",
-      "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
-      "foundAt": "2026-12-07T18:25:24.914Z"
-    },
-    {
-      "storeId": "makia-esplanadi",
-      "description": "-49% ORGANIC",
-      "percentage": "-49%",
-      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
-      "foundAt": "2026-12-07T18:25:24.914Z"
-    },
-    {
-      "storeId": "makia-esplanadi",
-      "description": "Ape Hooded Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Ape Hooded Sweatshirt Ape Hooded Sweatshirt Sale price $53.00 USD Regular price $106.00 USD",
+      "description": "Kekkonen Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Kekkonen Sweatshirt Kekkonen Sweatshirt Sale price $39.00 USD Regular price $78.00 USD Ape Hooded Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Ape H",
       "percentage": "-50%",
       "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
-      "foundAt": "2026-12-07T18:25:24.914Z"
+      "foundAt": "2026-12-15T00:28:41.303Z"
     },
     {
       "storeId": "makia-esplanadi",
-      "description": "-50% ORGANIC Add Choose SMLXLXXL Ape Hooded Sweatshirt Ape Hooded Sweatshirt Sale price $53.00 USD Regular price $106.00 USD",
+      "description": "-50% ORGANIC Add Choose SMLXLXXL Kekkonen Sweatshirt Kekkonen Sweatshirt Sale price $39.00 USD Regular price $78.00 USD",
       "percentage": "-50%",
       "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
-      "foundAt": "2026-12-07T18:25:24.914Z"
+      "foundAt": "2026-12-15T00:28:41.303Z"
+    },
+    {
+      "storeId": "makia-esplanadi",
+      "description": "-50% ORGANIC Add Choose SMLXLXXL",
+      "percentage": "-50%",
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-15T00:28:41.303Z"
+    },
+    {
+      "storeId": "makia-esplanadi",
+      "description": "-50% ORGANIC",
+      "percentage": "-50%",
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-15T00:28:41.303Z"
+    },
+    {
+      "storeId": "makia-esplanadi",
+      "description": "Ape Hooded Sweatshirt -50% ORGANIC Add Choose SMLXLXXL Ape Hooded Sweatshirt Ape Hooded Sweatshirt Sale price $52.00 USD Regular price $104.00 USD",
+      "percentage": "-50%",
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-15T00:28:41.303Z"
+    },
+    {
+      "storeId": "makia-esplanadi",
+      "description": "-50% ORGANIC Add Choose SMLXLXXL Ape Hooded Sweatshirt Ape Hooded Sweatshirt Sale price $52.00 USD Regular price $104.00 USD",
+      "percentage": "-50%",
+      "url": "https://www.makiaclothing.com/collections/suomen-kuvalehti",
+      "foundAt": "2026-12-15T00:28:41.303Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Jeffers Velvet Tuxedo Jacket €599 44 46 48 50 52 54 56 58",
+      "description": "Cardholder Leather Giftset €79 ONE SIZE",
       "url": "https://www.tigerofsweden.com/fi/",
-      "foundAt": "2026-12-07T18:25:35.668Z"
+      "foundAt": "2026-12-15T00:28:52.357Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Adley Cotton Tuxedo Shirt €229 37 38 39 40 41 42 43 44 45",
+      "description": "Heimdall 2-pack Cotton T-Shirts €89 L M S XL XS XXL",
       "url": "https://www.tigerofsweden.com/fi/",
-      "foundAt": "2026-12-07T18:25:35.668Z"
+      "foundAt": "2026-12-15T00:28:52.357Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Jonis Festive Wool Jacket €499 32 34 36 38 40 42 44 46",
+      "description": "Lianni Sheepskin Gloves €129 L M S XS",
       "url": "https://www.tigerofsweden.com/fi/",
-      "foundAt": "2026-12-07T18:25:35.668Z"
+      "foundAt": "2026-12-15T00:28:52.357Z"
     },
     {
       "storeId": "tiger-of-sweden",
-      "description": "Lucy Festive Satin Dress €379 32 34 36 38 40 42 44 46",
+      "description": "Anvia Narrow Nabuk Belt €89 75 80 85 90 95",
       "url": "https://www.tigerofsweden.com/fi/",
-      "foundAt": "2026-12-07T18:25:35.668Z"
+      "foundAt": "2026-12-15T00:28:52.357Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Trending Now AVERY €169.00 / Sale Elsa €279.00 €79.00 / Sale Elvi Dress €229.00 €79.00 / Sale Gerli Dress €229.00 €79.00 / Sale HAYDEN €198.00 €98.00 / Hely Dress €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "AVERY €169.00 / Sale Elsa €279.00 €79.00 / Sale Elvi Dress €229.00 €79.00 / Sale Gerli Dress €229.00 €79.00 / Sale HAYDEN €198.00 €98.00 / Hely Dress €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Skip to content EDITION OF 50 PIECES50 X 50 X 50 X 50 X 50 X 50 XNUMBERED EDITIONS ONLY NUMBERED EDITIONS, PLEASE BUY LESSWE ARE EVEN MORE SUSTAINABLE/// WELCOME TO OUR ART UNIVERSENO SOCIAL MEDIA ***",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Sale Elsa €279.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Elsa €279.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Sale Elvi Dress €229.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Elvi Dress €229.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "ivana-helsinki",
       "description": "Sale Gerli Dress €229.00 €79.00 /",
       "url": "https://www.ivanahelsinki.com/",
-      "foundAt": "2026-12-07T18:25:37.239Z"
+      "foundAt": "2026-12-15T00:28:53.946Z"
     },
     {
       "storeId": "uff-kamppi",
       "description": "VARAINKERUUkampanjat myymälöissä",
       "url": "https://uff.fi/myymala-kampanjat/",
-      "foundAt": "2026-12-07T18:25:50.857Z"
-    },
-    {
-      "storeId": "gigantti-sport-kamppi",
-      "description": "Outlettäydennetty!",
-      "url": "https://www.xxl.fi/",
-      "foundAt": "2026-12-07T18:26:01.145Z"
-    },
-    {
-      "storeId": "gigantti-sport-kamppi",
-      "description": "Outletin myydyimmät",
-      "url": "https://www.xxl.fi/",
-      "foundAt": "2026-12-07T18:26:01.145Z"
-    },
-    {
-      "storeId": "gigantti-sport-kamppi",
-      "description": "Viikon kampanjat | XXL",
-      "url": "https://www.xxl.fi/kampanjat?cid=outlet",
-      "foundAt": "2026-12-07T18:26:02.487Z"
-    },
-    {
-      "storeId": "gigantti-sport-kamppi",
-      "description": "Uusi alempi hinta!",
-      "url": "https://www.xxl.fi/kampanjat?cid=outlet",
-      "foundAt": "2026-12-07T18:26:02.487Z"
+      "foundAt": "2026-12-15T00:29:06.846Z"
     }
   ]
 }
